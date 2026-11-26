@@ -1,0 +1,35 @@
+[
+  {
+    "name": "customs",
+    "required": [
+      "declarationId",
+      "sourceAllocations",
+      "quantityKg"
+    ],
+    "example": {
+      "declarationId": "dec-sample",
+      "sourceAllocations": [
+        {
+          "sourceId": "source-a",
+          "quantityKg": 18000
+        }
+      ],
+      "quantityKg": 18000
+    }
+  },
+  {
+    "name": "terminal",
+    "required": [
+      "loadingId",
+      "tankId",
+      "shipId",
+      "limitKg"
+    ],
+    "example": {
+      "loadingId": "load-sample",
+      "tankId": "tank-a",
+      "shipId": "ship-a",
+      "limitKg": 18000
+    }
+  }
+]

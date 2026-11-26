@@ -1,0 +1,151 @@
+[
+  {
+    "id": "tank-a",
+    "kind": "tank",
+    "links": [],
+    "capacityKg": 100000,
+    "qualifiedKinds": [
+      "LPG"
+    ],
+    "pipeline": "pipe-1"
+  },
+  {
+    "id": "tank-b",
+    "kind": "tank",
+    "links": [],
+    "capacityKg": 80000,
+    "qualifiedKinds": [
+      "LPG"
+    ],
+    "pipeline": "pipe-1"
+  },
+  {
+    "id": "source-a",
+    "kind": "source-lot",
+    "links": [],
+    "commodityKind": "LPG",
+    "bonded": true,
+    "importDeclaration": "IMP-A"
+  },
+  {
+    "id": "source-b",
+    "kind": "source-lot",
+    "links": [],
+    "commodityKind": "LPG",
+    "bonded": true,
+    "importDeclaration": "IMP-B"
+  },
+  {
+    "id": "fill-a",
+    "kind": "tank-content",
+    "links": [
+      "tank-a",
+      "source-a"
+    ],
+    "quantityKg": 40000,
+    "revision": 1
+  },
+  {
+    "id": "fill-b",
+    "kind": "tank-content",
+    "links": [
+      "tank-b",
+      "source-b"
+    ],
+    "quantityKg": 30000,
+    "revision": 1
+  },
+  {
+    "id": "sample-a",
+    "kind": "sample",
+    "links": [
+      "tank-a",
+      "fill-a"
+    ],
+    "sampledAt": "2026-12-01T00:00:00Z",
+    "compositionDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "id": "lab-a",
+    "kind": "inspection",
+    "links": [
+      "sample-a"
+    ],
+    "scopeKind": "LPG",
+    "result": "pass",
+    "validUntil": "2026-12-08T00:00:00Z"
+  },
+  {
+    "id": "ship-a",
+    "kind": "ship-order",
+    "links": [],
+    "quantityKg": 18000,
+    "shortToleranceKg": 100,
+    "arrival": "2026-12-02T01:00:00Z",
+    "departure": "2026-12-02T06:00:00Z"
+  },
+  {
+    "id": "ship-b",
+    "kind": "ship-order",
+    "links": [],
+    "quantityKg": 24000,
+    "shortToleranceKg": 100,
+    "arrival": "2026-12-02T03:00:00Z",
+    "departure": "2026-12-02T08:00:00Z"
+  },
+  {
+    "id": "berth",
+    "kind": "berth",
+    "links": [],
+    "pipeline": "pipe-1",
+    "rateKgHour": 10000
+  },
+  {
+    "id": "refill",
+    "kind": "incoming-refill",
+    "links": [
+      "tank-a",
+      "source-b"
+    ],
+    "quantityKg": 5000,
+    "at": "2026-12-02T02:30:00Z",
+    "revision": 2
+  },
+  {
+    "id": "meter-a",
+    "kind": "meter-reading",
+    "links": [],
+    "meterId": "M1",
+    "calibration": "c1",
+    "sequence": 1,
+    "cumulativeKg": 5000
+  },
+  {
+    "id": "meter-b",
+    "kind": "meter-reading",
+    "links": [],
+    "meterId": "M1",
+    "calibration": "c1",
+    "sequence": 2,
+    "cumulativeKg": 15000
+  },
+  {
+    "id": "meter-reset",
+    "kind": "meter-reading",
+    "links": [],
+    "meterId": "M1",
+    "calibration": "c2",
+    "sequence": 3,
+    "cumulativeKg": 0,
+    "previousEndKg": 15000
+  },
+  {
+    "id": "meter-c",
+    "kind": "meter-reading",
+    "links": [],
+    "meterId": "M1",
+    "calibration": "c2",
+    "sequence": 4,
+    "cumulativeKg": 8000
+  }
+]

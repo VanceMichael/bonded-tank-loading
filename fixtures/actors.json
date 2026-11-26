@@ -1,0 +1,26 @@
+[
+  {
+    "id": "actor-1",
+    "role": "dispatcher",
+    "organisation": "local-org",
+    "token": "synthetic-bonded-tank-loading-dispatcher"
+  },
+  {
+    "id": "actor-2",
+    "role": "quality",
+    "organisation": "local-org",
+    "token": "synthetic-bonded-tank-loading-quality"
+  },
+  {
+    "id": "actor-3",
+    "role": "customs",
+    "organisation": "local-org",
+    "token": "synthetic-bonded-tank-loading-customs"
+  },
+  {
+    "id": "actor-4",
+    "role": "terminal",
+    "organisation": "local-org",
+    "token": "synthetic-bonded-tank-loading-terminal"
+  }
+]
