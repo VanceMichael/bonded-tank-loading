@@ -2,21 +2,36 @@
   {
     "id": "arrival",
     "role": "custody",
-    "token": "synthetic-return-custody"
+    "token": "synthetic-return-custody",
+    "subjectId": "source-a",
+    "organisation": "local-org"
   },
   {
     "id": "lab",
     "role": "quality",
-    "token": "synthetic-return-quality"
+    "token": "synthetic-return-quality",
+    "subjectId": "source-a",
+    "organisation": "local-org"
   },
   {
     "id": "declarant",
     "role": "customs",
-    "token": "synthetic-return-customs"
+    "token": "synthetic-return-customs",
+    "subjectId": "export-a",
+    "organisation": "local-org"
   },
   {
     "id": "customer-agent",
     "role": "commercial",
-    "token": "synthetic-return-commercial"
+    "token": "synthetic-return-commercial",
+    "subjectId": "customer-a",
+    "organisation": "local-org"
+  },
+  {
+    "id": "customer-b-agent",
+    "role": "commercial",
+    "subjectId": "customer-b",
+    "organisation": "local-org",
+    "token": "synthetic-q7-customer-b-agent"
   }
 ]
