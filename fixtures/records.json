@@ -71,7 +71,7 @@
     "seal": "SEAL-A",
     "receivedKg": 5800,
     "sampleId": "S-A",
-    "vesselHold": "H1"
+    "vesselHold": "hold-a"
   },
   {
     "id": "proof-a",
@@ -148,6 +148,6 @@
     "seal": "SEAL-B",
     "receivedKg": 5900,
     "sampleId": "S-B",
-    "vesselHold": "H2"
+    "vesselHold": "hold-b"
   }
 ]
