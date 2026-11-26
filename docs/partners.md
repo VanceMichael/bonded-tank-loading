@@ -10,10 +10,8 @@
 
 ## 可用协作方
 
-- `customs` 必填字段：`declarationId`, `sourceAllocations`, `quantityKg`。正文样例位于 `fixtures/vendors.json`。
-- `terminal` 必填字段：`loadingId`, `tankId`, `shipId`, `limitKg`。正文样例位于 `fixtures/vendors.json`。
-
-customs回传分来源许可数量及releaseId；terminal回传loadingId，计量是独立到达的读数。
+- customs必填caseId、originalExportId、quantityKg、operation。operation使用bonded-restore、domestic-tax或export-correction。result给出逐份额acceptedKg、rejectedKg和正式confirmationId；accepted接单不是关务批准。
+- settlement必填claimId、customerId、amountMinor。result给出实际paidMinor和资金receiptId；未决结果不能视为已退款。
 
 撤回、释放或退款可发送新指令，正文保留相应必填标识并增加 `action` 和 `originalKey`。同一指令的查询始终使用原key，不能用新key查询旧结果。协作方是否完成该动作由回传结果表达，不在接收时假定成功。
 

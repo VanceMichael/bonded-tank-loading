@@ -1,26 +1,22 @@
 [
   {
-    "id": "actor-1",
-    "role": "dispatcher",
-    "organisation": "local-org",
-    "token": "synthetic-bonded-tank-loading-dispatcher"
+    "id": "arrival",
+    "role": "custody",
+    "token": "synthetic-return-custody"
   },
   {
-    "id": "actor-2",
+    "id": "lab",
     "role": "quality",
-    "organisation": "local-org",
-    "token": "synthetic-bonded-tank-loading-quality"
+    "token": "synthetic-return-quality"
   },
   {
-    "id": "actor-3",
+    "id": "declarant",
     "role": "customs",
-    "organisation": "local-org",
-    "token": "synthetic-bonded-tank-loading-customs"
+    "token": "synthetic-return-customs"
   },
   {
-    "id": "actor-4",
-    "role": "terminal",
-    "organisation": "local-org",
-    "token": "synthetic-bonded-tank-loading-terminal"
+    "id": "customer-agent",
+    "role": "commercial",
+    "token": "synthetic-return-commercial"
   }
 ]

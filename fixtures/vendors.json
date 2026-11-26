@@ -2,34 +2,29 @@
   {
     "name": "customs",
     "required": [
-      "declarationId",
-      "sourceAllocations",
-      "quantityKg"
+      "caseId",
+      "originalExportId",
+      "quantityKg",
+      "operation"
     ],
     "example": {
-      "declarationId": "dec-sample",
-      "sourceAllocations": [
-        {
-          "sourceId": "source-a",
-          "quantityKg": 18000
-        }
-      ],
-      "quantityKg": 18000
+      "caseId": "return-sample",
+      "originalExportId": "export-a",
+      "quantityKg": 5000,
+      "operation": "bonded-restore"
     }
   },
   {
-    "name": "terminal",
+    "name": "settlement",
     "required": [
-      "loadingId",
-      "tankId",
-      "shipId",
-      "limitKg"
+      "claimId",
+      "customerId",
+      "amountMinor"
     ],
     "example": {
-      "loadingId": "load-sample",
-      "tankId": "tank-a",
-      "shipId": "ship-a",
-      "limitKg": 18000
+      "claimId": "claim-sample",
+      "customerId": "customer-a",
+      "amountMinor": 100000
     }
   }
 ]
